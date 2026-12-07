@@ -1,10 +1,10 @@
 {
   "MANUFACTURER": "Google",
-  "MODEL": "Pixel 11 Pro",
-  "FINGERPRINT": "google/grizzly_beta/grizzly:CANARY/ZP11.261016.008/16754936:user/release-keys",
+  "MODEL": "Pixel 11 Pro Fold",
+  "FINGERPRINT": "google/yogi_beta/yogi:CANARY/ZP11.261016.008/16754936:user/release-keys",
   "BRAND": "google",
-  "PRODUCT": "grizzly_beta",
-  "DEVICE": "grizzly",
+  "PRODUCT": "yogi_beta",
+  "DEVICE": "yogi",
   "SECURITY_PATCH": "2026-11-05",
   "FIRST_API_LEVEL": "37",
   "DEVICE_INITIAL_SDK_INT": 37
