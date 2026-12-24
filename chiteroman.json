@@ -1,9 +1,9 @@
 {
   "MANUFACTURER": "Google",
-  "MODEL": "Pixel Fold",
-  "FINGERPRINT": "google/felix_beta/felix:CANARY/ZP11.261120.006/17159518:user/release-keys",
-  "PRODUCT": "felix_beta",
-  "DEVICE": "felix",
+  "MODEL": "Pixel 11",
+  "FINGERPRINT": "google/cubs_beta/cubs:CANARY/ZP11.261120.006/17159518:user/release-keys",
+  "PRODUCT": "cubs_beta",
+  "DEVICE": "cubs",
   "SECURITY_PATCH": "2026-12-05",
-  "DEVICE_INITIAL_SDK_INT": "33"
+  "DEVICE_INITIAL_SDK_INT": "37"
 }
